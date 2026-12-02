@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Movie Discovery - Khám phá những bộ phim đáng xem.">
+  <title>Movie Discovery | Khám phá phim</title>
+  <link rel="stylesheet" href="bt38.css">
+  <script src="bt38.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span><span>Movie<span class="brand-accent">Discovery</span></span></a>
+    <div class="header-actions">
+      <span class="student-tag">Trần Gia Đạt · 241A010634</span>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Chuyển chế độ sáng tối"><span id="themeIcon">☾</span><span class="toggle-label">Chế độ tối</span></button>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="sidebar-heading">
+        <p class="eyebrow">KHÁM PHÁ</p>
+        <h2>Tìm bộ phim<br>của bạn</h2>
+      </div>
+      <label class="field-label" for="searchInput">Tìm kiếm phim</label>
+      <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchInput" type="text" placeholder="Nhập tên phim..." autocomplete="off"></div>
+      <div class="filter-heading"><h3>Thể loại</h3><button id="clearFilters" class="text-button" type="button">Xóa lọc</button></div>
+      <div id="genreFilters" class="genre-list" aria-label="Lọc theo thể loại"></div>
+      <div class="sidebar-note"><span>✦</span><p>Gợi ý dành cho bạn<br><small>Chọn thể loại hoặc tìm tên phim để khám phá.</small></p></div>
+      <a class="home-link" href="bt38.html">← Trang chủ bài tập 38</a>
+    </aside>
+
+    <main class="main-content">
+      <section class="hero">
+        <div><p class="eyebrow">ĐỀ XUẤT HÔM NAY</p><h1>Thế giới điện ảnh<br><span>trong tầm tay.</span></h1><p class="hero-copy">Khám phá những câu chuyện tuyệt vời qua bộ sưu tập phim được tuyển chọn.</p></div>
+        <div class="hero-art" aria-hidden="true"><div class="film-reel">✦</div><div class="hero-caption">YOUR NEXT<br>FAVORITE FILM</div></div>
+      </section>
+      <section class="results-section">
+        <div class="section-top"><div><p class="eyebrow">BỘ SƯU TẬP</p><h2>Phim dành cho bạn</h2></div><p id="resultCount" class="result-count"></p></div>
+        <div id="movieGrid" class="movie-grid" aria-live="polite"></div>
+        <div id="emptyState" class="empty-state" hidden><span>⌕</span><h3>Không tìm thấy phim</h3><p>Hãy thử từ khóa hoặc thể loại khác.</p></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="movieModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="modalClose" class="modal-close" type="button" aria-label="Đóng">×</button>
+      <div id="modalContent" class="modal-content"></div>
+    </section>
+  </div>
+  <footer class="site-footer">MOVIE DISCOVERY <span>·</span> Bài tập 39 – Lập trình Web</footer>
+</body>
+</html>
